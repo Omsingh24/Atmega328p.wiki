@@ -13,4 +13,3 @@ WinAVR-20100110 -
 USBaspDriver installer-
 [http://zadig.akeo.ie/](http://zadig.akeo.ie/)
 
-Configuring AtmelStudio for USBasp:
